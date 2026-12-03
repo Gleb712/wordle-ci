@@ -75,7 +75,7 @@ def format_result(guess, marks):
             cells.append(f"({letter})")
         else:
             cells.append(f" {letter} ")
-    return " ".join(cells)
+    return "".join(cells)   # Убрал пробел для появления ошибки
 
 
 def choose_secret(words, seed=None):
