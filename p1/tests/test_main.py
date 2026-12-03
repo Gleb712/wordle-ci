@@ -57,9 +57,8 @@ class ValidateGuessTest(unittest.TestCase):
 
     def test_digits_and_spaces_are_rejected(self):
         for bad_input in ["12345", "кни1а", "кн га"]:
-            with self.subTest(bad_input=bad_input):
-                with self.assertRaises(ValueError):
-                    validate_guess(bad_input)
+            with self.subTest(bad_input=bad_input), self.assertRaises(ValueError):
+                validate_guess(bad_input)
 
 
 class CheckGuessTest(unittest.TestCase):
