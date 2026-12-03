@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "wordle-demo-token"
+description = "Synthetic token for the Wordle CI exercise"
+regex = '''WORDLE_DEMO_TOKEN_[A-Z0-9]{12}'''
+keywords = ["WORDLE_DEMO_TOKEN_"]
